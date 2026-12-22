@@ -1,14 +1,33 @@
+# tharaguc/sakkiのリリース時に自動生成される。直接編集しない。
 class Sakki < Formula
   desc "Pick a recent command from your shell history"
   homepage "https://github.com/tharaguc/sakki"
-  url "https://github.com/tharaguc/sakki/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "298fdd7590068e791ba26e7f48ab36f2dad395e9b14c61a4d64fed18ed67e8e9"
   license "MIT"
 
-  depends_on "go" => :build
+  on_macos do
+    on_arm do
+      url "https://github.com/tharaguc/sakki/releases/download/v0.1.1/sakki_0.1.1_darwin_arm64.tar.gz"
+      sha256 "3658c86343c4c7ce8273ae4b8e0de031caac709c65d4ab5bb16f2e6ff9ba5559"
+    end
+    on_intel do
+      url "https://github.com/tharaguc/sakki/releases/download/v0.1.1/sakki_0.1.1_darwin_amd64.tar.gz"
+      sha256 "6ae4f1d510f275bcacb0ad3a1a015aab9c7efc3776c91045079822f6f9454323"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/tharaguc/sakki/releases/download/v0.1.1/sakki_0.1.1_linux_arm64.tar.gz"
+      sha256 "da91854f2a89c110f2eb774b81141ff6edfe09d64694d8ad76e5c1d5589ad49d"
+    end
+    on_intel do
+      url "https://github.com/tharaguc/sakki/releases/download/v0.1.1/sakki_0.1.1_linux_amd64.tar.gz"
+      sha256 "629b72f1904414b563fd841533b9bc03e95fd69d8c4cbb39092f4d5ac68d7a56"
+    end
+  end
 
   def install
-    system "go", "build", *std_go_args(ldflags: "-X main.version=#{version}")
+    bin.install "sakki"
   end
 
   def caveats
