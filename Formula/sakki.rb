@@ -6,23 +6,23 @@ class Sakki < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tharaguc/sakki/releases/download/v0.2.0/sakki_0.2.0_darwin_arm64.tar.gz"
-      sha256 "e8fb7f3e45d53297df7f45affdd1444ecb62b73b79a82fcf564dcb772b3044a6"
+      url "https://github.com/tharaguc/sakki/releases/download/v0.3.0/sakki_0.3.0_darwin_arm64.tar.gz"
+      sha256 "ef7ff4080c20fcd3b422e6e3e45b26503046c485c705470e02a85fad9c4b7a41"
     end
     on_intel do
-      url "https://github.com/tharaguc/sakki/releases/download/v0.2.0/sakki_0.2.0_darwin_amd64.tar.gz"
-      sha256 "d44b252525de62c09d29d2971024d0514929cd422d6c7c43f84e0ac0d8ea60cc"
+      url "https://github.com/tharaguc/sakki/releases/download/v0.3.0/sakki_0.3.0_darwin_amd64.tar.gz"
+      sha256 "bf6266c2de2fb0c65629986a6e92e128ce54e2cb3a0e849a3bf4a923a7598b37"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tharaguc/sakki/releases/download/v0.2.0/sakki_0.2.0_linux_arm64.tar.gz"
-      sha256 "25ca43ffeb2473204f8efe25af045d93e3be0f1cca8ae6997afb533ea6e6d28f"
+      url "https://github.com/tharaguc/sakki/releases/download/v0.3.0/sakki_0.3.0_linux_arm64.tar.gz"
+      sha256 "49ff03e8a1f45bb0a29b388c915bc4d86e5b7424453c12d2ecf60d4203a78608"
     end
     on_intel do
-      url "https://github.com/tharaguc/sakki/releases/download/v0.2.0/sakki_0.2.0_linux_amd64.tar.gz"
-      sha256 "4e69b12c38a9dd87336be44b32607eb4408f81eb0559c69bfb14f2a7adfbe4e1"
+      url "https://github.com/tharaguc/sakki/releases/download/v0.3.0/sakki_0.3.0_linux_amd64.tar.gz"
+      sha256 "c0eefe9068e3598cd4783250c00c8a3dc6c8954ee68bbdd492d5e33b6a0f6913"
     end
   end
 
